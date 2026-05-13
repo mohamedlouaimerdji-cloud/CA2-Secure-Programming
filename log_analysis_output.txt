@@ -1,0 +1,5 @@
+[*] Analysing vuln-demo/vuln-demo/access.log (last 3600s)
+[*] Output dir: /tmp/cw-logs-3r8a
+SQLI_LOGIN_BYPASS ip=127.0.0.1 user=alice attempted_user="'
+SQLI_SEARCH ip=127.0.0.1 q="%'
+STORED_XSS ip=127.0.0.1 user=alice body_preview="<img
