@@ -1,0 +1,7 @@
+[2026-05-15T20:58:32Z] Pre-flight checks  (target ref=nonexistent-branch)
+[2026-05-15T20:58:32Z] Snapshotting current -> previous
+[2026-05-15T20:58:37Z] Fetching ref=nonexistent-branch
+error: pathspec 'nonexistent-branch' did not match any file(s) known to git
+[!] Failed at line 71
+[2026-05-15T20:58:39Z] ROLLBACK: restoring previous deployment
+[2026-05-15T20:58:41Z] ROLLBACK complete — previous version is back up

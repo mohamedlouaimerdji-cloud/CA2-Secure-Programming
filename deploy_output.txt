@@ -1,0 +1,13 @@
+[2026-05-15T20:55:48Z] Pre-flight checks  (target ref=main)
+[2026-05-15T20:55:48Z] Snapshotting current -> previous
+[2026-05-15T20:55:53Z] Fetching ref=main
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+Already up to date.
+[2026-05-15T20:55:57Z] Creating venv & installing requirements
+
+[notice] A new release of pip is available: 26.0.1 -> 26.1.1
+[notice] To update, run: C:\Users\TUF-DASH-F15\Desktop\Secure programming Scripting\current\.venv\Scripts\python.exe -m pip install --upgrade pip
+[2026-05-15T20:56:01Z] Starting app
+[2026-05-15T20:56:01Z] Health-checking http://127.0.0.1:5050/ (timeout 20s)
+[2026-05-15T20:56:02Z] HEALTHY after 1s — deployment SUCCESS  ref=main
