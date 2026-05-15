@@ -1,7 +1,63 @@
-[2026-05-15T20:58:32Z] Pre-flight checks  (target ref=nonexistent-branch)
-[2026-05-15T20:58:32Z] Snapshotting current -> previous
-[2026-05-15T20:58:37Z] Fetching ref=nonexistent-branch
-error: pathspec 'nonexistent-branch' did not match any file(s) known to git
-[!] Failed at line 71
-[2026-05-15T20:58:39Z] ROLLBACK: restoring previous deployment
-[2026-05-15T20:58:41Z] ROLLBACK complete — previous version is back up
+[2026-05-15T23:13:59Z] Pre-flight checks
+[2026-05-15T23:14:00Z] Tagging current image as previous...
+[2026-05-15T23:14:01Z] Stopping existing container...
+comment-wall-app
+comment-wall-app
+[2026-05-15T23:14:04Z] Building Docker image comment-wall:latest...
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 564B done
+#1 DONE 0.0s
+
+#2 [auth] library/python:pull token for registry-1.docker.io
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim
+#3 DONE 1.8s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/python:3.12-slim@sha256:401f6e1a67dad31a1bd78e9ad22d0ee0a3b52154e6bd30e90be696bb6a3d7461
+#5 resolve docker.io/library/python:3.12-slim@sha256:401f6e1a67dad31a1bd78e9ad22d0ee0a3b52154e6bd30e90be696bb6a3d7461 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 160.81kB 0.1s done
+#6 DONE 0.1s
+
+#7 [2/6] RUN groupadd -r app && useradd -r -g app -d /app -s /sbin/nologin app
+#7 CACHED
+
+#8 [3/6] WORKDIR /app
+#8 CACHED
+
+#9 [4/6] COPY --chown=app:app vuln-demo/vuln-demo/requirements.txt .
+#9 CACHED
+
+#10 [5/6] RUN pip install --no-cache-dir -r requirements.txt
+#10 CACHED
+
+#11 [6/6] COPY --chown=app:app vuln-demo/vuln-demo/ .
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:7921bd887ec13b0bfa62db558f5a328fff219897b519f30ccdab54947e792bb7 done
+#12 exporting config sha256:82a614a020c156522697e3900d09f42a3dd55ec3e7117b39f8eba61524e98631 done
+#12 exporting attestation manifest sha256:0e8f78cc5dfdccdfb14c69f79441b0578f497b6866849deda085c611f2be00eb 0.0s done
+#12 exporting manifest list sha256:10291e5a7f739892510bdd7c51461e86b844563ee7e69d0b11e28c1c15925df6 0.0s done
+#12 naming to docker.io/library/comment-wall:latest done
+#12 unpacking to docker.io/library/comment-wall:latest done
+#12 DONE 0.1s
+[2026-05-15T23:14:07Z] Starting container...
+db2fedde35ec5d47391cfbedc67a6d2dfe685ecced9724aa4dfb10d9688db672
+[2026-05-15T23:14:08Z] Health-checking http://127.0.0.1:9999/ (timeout 20s)
+[2026-05-15T23:15:14Z] Health-check FAILED
+[2026-05-15T23:15:14Z] ROLLBACK: restoring previous container
+comment-wall-app
+comment-wall-app
+269cff5e7fd1eb8d56d43b41ae1f548fcaa3d5b7594fb768e6c835d75e53cf73
+[2026-05-15T23:15:18Z] ROLLBACK complete — previous version is back up
