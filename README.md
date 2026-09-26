@@ -1,10 +1,4 @@
-# CA2 — Advanced Secure Development and Automation
-**Module:** Secure Programming and Scripting  
-**Student:** Mohamed Louai Merdji (2026197)  
-**Lecturer:** Dr Matt Lemon  
-**Institution:** CCT College Dublin  
 
----
 
 ## Overview
 
